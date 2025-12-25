@@ -83,7 +83,7 @@ export default function EmployeesPage() {
         </tbody>
       </table>
 
-      <div style={{marginBottom:"20px"}}>
+      <div style={{display: "flex", justifyContent:"space-between", gap: "10px", marginBottom:"20px"}}>
         <button disabled = {page === 1} onClick={() => setPage(page - 1)} style={{marginRight:"10px"}}>
           Previous
         </button>
